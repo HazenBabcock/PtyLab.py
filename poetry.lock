@@ -3334,4 +3334,4 @@ dev = ["black", "ipykernel", "pre-commit"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.9, <3.13"
-content-hash = "c513395350e5b7d1d311db2d316e9a92adc84efb7dbbd6e87f5be7d3215661aa"
+content-hash = "a9ff1893d5c33da9a3ce4dd48d7cb30b18e3e84547fd5463ef5f434579ef0540"

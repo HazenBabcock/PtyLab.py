@@ -10,7 +10,7 @@ packages = [
 
 [tool.poetry.dependencies]
 python = ">=3.9, <3.13"
-numpy = ">=1.22, <2.0.0"
+numpy = ">=1.22"
 matplotlib = "^3.7.2"
 h5py = "^3.9.0"
 scipy = "^1.11.1"
